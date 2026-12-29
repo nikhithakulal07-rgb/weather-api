@@ -11,7 +11,7 @@ This project fetches real-time weather details (temperature and wind speed) for 
 - API Endpoint: https://api.open-meteo.com/v1/forecast?latitude=12.9141&longitude=74.8560&current_weather=true
 - API Key: Not required (uses a public API, so no .env file is needed).
 
-File Structure
+## File Structure
 
 - main.py - Contains the main Python code that connects to the API and displays the data.
 
