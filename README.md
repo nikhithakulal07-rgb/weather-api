@@ -15,7 +15,7 @@ File Structure
 
 - main.py - Contains the main Python code that connects to the API and displays the data.
 
-How to Run the Application
+## How to Run 
 
 1. Install the required library by running:
 ```bash
