@@ -1,6 +1,6 @@
 import requests
 
-url = "https://open-meteo.com"
+url = "https://api.open-meteo.com/v1/forecast?latitude=12.9141&longitude=74.8560&current_weather=true"
 
 
 print("Fetching live weather data...")
